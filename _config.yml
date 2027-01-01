@@ -10,7 +10,7 @@ locale                   : "en"
 title                    : "Ethyreal: Mobile Development"
 title_separator          : "-"
 name                     : "George Webster"
-description              : "Writings about software craftsmanship.  These days I mostly write about Swift, Objective-C and mobile artitecture."
+description              : "Writings about software craftsmanship.  These days I mostly write about Swift, Objective-C and mobile architecture."
 url                      : "https://ethyreal.com" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -79,8 +79,8 @@ analytics:
 author:
   name             : "George Webster"
   avatar           : "/assets/images/profile-linked-in.jpg"
-  bio              : "Aspiring Software Craftsman.  These days I mostly write about Swift, Objective-C and mobile artitecture."
-  location         : "San Fransisco"
+  bio              : "iOS engineer and technical leader.  These days I mostly write about Swift, Objective-C and mobile architecture."
+  location         : "San Francisco"
   email            :
   uri              :
   bitbucket        :

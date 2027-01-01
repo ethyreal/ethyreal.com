@@ -190,7 +190,7 @@ Lead Programmer
 A developer's skills should not be summed up as a laundry list... one merely grabs the right tool for the job.  These are the ones I've been reaching for lately:
 
 - Languages and Apple Frameworks
-	- Swift, Objective-C, SwiftUI, UIKit, Swift concurrency (async/await, async sequences), Combine, SwiftData, Core Data, Vision, Core Image, Swift Testing, C++
+	- Swift, Objective-C, SwiftUI, UIKit, Swift concurrency (async/await, async sequences), Combine, SwiftData, Core Data, Vision, Core Image, Swift Testing, Python, C++
 - Architecture
 	- MVVM, unidirectional data flow, dependency injection, modular frameworks, caching and offline storage, networking, GraphQL, SQLite and full-text search, design systems
 - Engineering Practices

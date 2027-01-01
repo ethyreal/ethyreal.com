@@ -91,7 +91,7 @@ Senior Software Engineer
 - Rewrote core architectural layers (data, networking, routing)
 - Mentored the team through code review, pair programming and book clubs
 
-[trulia.com](https://www.trulia.com), [Trulia Real Estate App](https://apps.apple.com/app/id288487321), [Trulia Rentals App](https://apps.apple.com/us/app/trulia-rentals/id508163604), [premieragent.zillow.com](http://premieragent.zillow.com), [Premier Agent App](https://itunes.apple.com/us/app/premier-agent-power-zillow/id489692273?mt=8)
+[trulia.com](https://www.trulia.com), [Trulia Real Estate App](https://apps.apple.com/app/id288487321), [Trulia Rentals App](https://apps.apple.com/us/app/trulia-rentals/id508163604), [zillow.com/premier-agent](https://www.zillow.com/premier-agent/), [Premier Agent App](https://itunes.apple.com/us/app/premier-agent-power-zillow/id489692273?mt=8)
 
 
 ### Roambi (Mellmo Inc) ###
